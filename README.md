@@ -1,32 +1,132 @@
-# 🏦 Bank Transaction Classification System
+<div align="center">
 
-Sistem klasifikasi transaksi bank berbasis Machine Learning dengan analisis customer clustering dan Streamlit dashboard.
+# 🏦 BANK-TRANSACTION-CLASSIFICATION
 
-## 📊 Overview
+_Machine Learning Classification System for Bank Transaction Categorization & Customer Clustering_
 
-Aplikasi ini mengklasifikasikan transaksi bank ke dalam 4 kategori berdasarkan profil customer:
+[![Last Commit](https://img.shields.io/github/last-commit/richalfajril/bank-transaction-clustering-and-classification)](https://github.com/richalfajril/bank-transaction-clustering-and-classification/commits/main)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.51.0-FF4B4B?style=flat-square&logo=streamlit)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-- **🟣 Category A - Retirees**: Transaksi konservatif via ATM, saldo stabil (~$3,411)
-- **🔵 Category B - Engineers**: Transaksi profesional via cabang, saldo besar (~$7,254)
-- **🟢 Category C - Students**: Transaksi digital via online, saldo rendah (~$2,612) - HIGH RISK
-- **🟡 Category D - Doctors**: Transaksi premium via ATM, saldo sangat tinggi (~$7,305)
+### 🚀 [Try the Live Demo](https://bank-transaction-clustering-and-classification.streamlit.app/)
+
+Akses aplikasi Streamlit secara online tanpa perlu instalasi lokal
+
+Built with the tools and technologies:
+
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Random Forest](https://img.shields.io/badge/Random%20Forest-2E7D32?style=for-the-badge&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-368DE4?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Customer Clusters](#customer-clusters)
+- [Metodologi dan Pemodelan](#metodologi-dan-pemodelan)
+- [Hasil dan Evaluasi](#hasil-dan-evaluasi)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+  - [Usage](#usage)
+- [Struktur Proyek](#struktur-proyek)
+
+---
+
+## Overview
+
+Sistem klasifikasi transaksi bank berbasis Machine Learning dengan analisis customer clustering dan Streamlit dashboard. Aplikasi ini mengklasifikasikan transaksi bank ke dalam 4 kategori berdasarkan profil customer dengan akurasi tinggi dan insight bisnis yang actionable.
+
+**Tujuan Utama:**
+
+- ✅ Klasifikasi transaksi ke 4 kategori customer
+- ✅ Identifikasi fraud risk untuk setiap cluster
+- ✅ Memberikan business strategy recommendations
+- ✅ Real-time prediction dan batch processing
+- ✅ Comprehensive analytics dan visualization
+
+## Key Features
+
+### 📊 Single Transaction Prediction
+
+- Input transaksi secara manual
+- Hasil klasifikasi instant dengan confidence score
+- Probabilitas distribusi untuk setiap kategori
+- Input validation dengan range checking
+
+### 📈 Batch Prediction
+
+- Upload CSV dengan multiple transaksi
+- Proses dalam batch dan download hasil
+- Filter berdasarkan confidence dan kategori
+- Export ke CSV, JSON, atau Excel format
+
+### 📉 Data Analysis
+
+- Statistik dataset lengkap dan comprehensive
+- Distribusi feature visualization
+- Feature importance analysis dari Random Forest
+- Categorical dan numerical feature breakdown
+
+### 🎯 Model Performance
+
+- Confusion matrix detailed
+- Per-class metrics (precision, recall, F1)
+- Overall accuracy dan classification report
+- Training data evaluation
+
+### 🔬 Cluster Analysis
+
+- Detail profil setiap customer cluster
+- Business strategy recommendations per cluster
+- Risk assessment dan security measures
+- Cluster comparison matrix
+- Visualization cluster distribution
+
+### 📋 Prediction History
+
+- Track semua prediksi yang dibuat
+- Summary statistics dan trending
+- Export history sebagai CSV/JSON
+- Clear history functionality
+
+## Customer Clusters
+
+| Cluster | Kategori  | Profesi   | Channel | Saldo Rata-rata | Risk Level  | Business Value  |
+| ------- | --------- | --------- | ------- | --------------- | ----------- | --------------- |
+| 🟣 0    | Retirees  | Pensiunan | ATM     | $3,411          | Low-Medium  | Medium          |
+| 🔵 1    | Engineers | Engineer  | Branch  | $7,254          | Low         | High            |
+| 🟢 2    | Students  | Student   | Online  | $2,612          | **HIGH** ⚠️ | Medium (Future) |
+| 🟡 3    | Doctors   | Doctor    | ATM     | $7,305          | Medium      | Very High       |
 
 ## 🚀 Quick Start
 
-### Requirements
+### 🌐 Try Live Demo
+
+Akses aplikasi langsung tanpa perlu install lokal:
+👉 **https://bank-transaction-clustering-and-classification.streamlit.app/**
+
+### Requirements (Untuk Local Setup)
 
 - Python 3.12+
 - Streamlit 1.51.0
 - scikit-learn 1.6.1
 - pandas, numpy, matplotlib, seaborn
 
-### Installation
+### Installation (Local)
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run Application
+### Run Application (Local)
 
 ```bash
 # English version
