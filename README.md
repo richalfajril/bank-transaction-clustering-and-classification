@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏦 BANK-TRANSACTION-CLASSIFICATION
+# 🏦 BANK-TRANSACTION-CLUSTERING-AND-CLASSIFICATION
 
 _Machine Learning Classification System for Bank Transaction Categorization & Customer Clustering_
 
