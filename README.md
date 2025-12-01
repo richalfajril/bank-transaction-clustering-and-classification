@@ -17,7 +17,12 @@ Built with the tools and technologies:
 
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Random Forest](https://img.shields.io/badge/Random%20Forest-2E7D32?style=for-the-badge&logoColor=white)
+![Gradient Boosting](https://img.shields.io/badge/Gradient%20Boosting-FF6B35?style=for-the-badge&logoColor=white)
+![Decision Tree](https://img.shields.io/badge/Decision%20Tree-4A90E2?style=for-the-badge&logoColor=white)
+![K-Means](https://img.shields.io/badge/K--Means-9B59B6?style=for-the-badge&logoColor=white)
+![PCA](https://img.shields.io/badge/PCA-1ABC9C?style=for-the-badge&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-368DE4?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
 
